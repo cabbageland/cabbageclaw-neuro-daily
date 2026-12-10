@@ -17,6 +17,12 @@ If a paper claims precision stimulation, it should specify:
 3. **Controller / selection logic** — how does the intervention decide where, when, or how to stimulate?
 4. **Validation** — what evidence shows the stimulation changed the intended signal or circuit, not just a downstream clinical score?
 
+## Readout-validity gate: reliability at the right timescale
+
+The December 10, 2026 [infant-EEG reliability preserve](../paper_notes/infant_eeg_reliability_stability_nuisance.md) adds an upstream measurement gate. Spectral features have median within-session ICC 0.96 at both infant visits but cross-visit consistency ICC 0.42 over roughly six months. These are discovery-set feature medians, not clinical prediction scores. Repeatable signal-quality differences can also support person discriminability; the paper does not identify an artifact fraction or test stimulation.
+
+Specify whether a readout represents a **stable trait**, a **changing state**, or an **intervention response**, and validate precision, nuisance specificity, and transport at the matching timescale. Real infant development makes low long-interval ICC ambiguous; it is not automatically a defect in a state marker. Pair this measurement gate with the existing [node-strength comparator for controllability](../paper_notes/controllability_strength_cognitive_specificity.md) and the [sham-controlled bipolar TBS clinical null](../paper_notes/bipolar_i_itbs_sham_null_trial.md): repeatable measurement, uniquely informative mechanism, target engagement, and clinical benefit are distinct claims. Their connection is a proposed evaluation framework, not a controller demonstrated by these papers.
+
 ## Pattern from recent papers
 
 ### Stronger pattern
