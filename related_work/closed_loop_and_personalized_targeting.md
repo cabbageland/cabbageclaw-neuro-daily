@@ -23,6 +23,10 @@ The December 10, 2026 [infant-EEG reliability preserve](../paper_notes/infant_ee
 
 Specify whether a readout represents a **stable trait**, a **changing state**, or an **intervention response**, and validate precision, nuisance specificity, and transport at the matching timescale. Real infant development makes low long-interval ICC ambiguous; it is not automatically a defect in a state marker. Pair this measurement gate with the existing [node-strength comparator for controllability](../paper_notes/controllability_strength_cognitive_specificity.md) and the [sham-controlled bipolar TBS clinical null](../paper_notes/bipolar_i_itbs_sham_null_trial.md): repeatable measurement, uniquely informative mechanism, target engagement, and clinical benefit are distinct claims. Their connection is a proposed evaluation framework, not a controller demonstrated by these papers.
 
+## Comparator-validity gate: map replication is not target superiority
+
+The December 16, 2026 [pgACC-versus-sgACC preserve](../paper_notes/pregenual_cingulate_connectivity_not_target_superiority.md) supports adding a network comparator, not replacing a treatment target. The prefrontal coupling pattern replicates across large resting datasets; the small uncorrected clinical association does not replicate in a second cohort. Clinical scores come from group-map connectivity sampled at individual stimulation coordinates, not individual-connectome prediction. Neither stronger coupling nor BOLD Granger directionality establishes intervention leverage. Compare candidate maps under matched seed reliability, preprocessing, anatomy, and electric-field exposure; then independently test target engagement and clinical benefit. A significant association for one map and a nonsignificant association for another is not a head-to-head statistical comparison. This evaluation gate is our synthesis, not a demonstrated controller.
+
 ## Pattern from recent papers
 
 ### Stronger pattern
