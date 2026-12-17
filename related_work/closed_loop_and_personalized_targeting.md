@@ -27,6 +27,12 @@ Specify whether a readout represents a **stable trait**, a **changing state**, o
 
 The December 16, 2026 [pgACC-versus-sgACC preserve](../paper_notes/pregenual_cingulate_connectivity_not_target_superiority.md) supports adding a network comparator, not replacing a treatment target. The prefrontal coupling pattern replicates across large resting datasets; the small uncorrected clinical association does not replicate in a second cohort. Clinical scores come from group-map connectivity sampled at individual stimulation coordinates, not individual-connectome prediction. Neither stronger coupling nor BOLD Granger directionality establishes intervention leverage. Compare candidate maps under matched seed reliability, preprocessing, anatomy, and electric-field exposure; then independently test target engagement and clinical benefit. A significant association for one map and a nonsignificant association for another is not a head-to-head statistical comparison. This evaluation gate is our synthesis, not a demonstrated controller.
 
+## Resolution-validity gate: pathway agreement does not validate every edge
+
+The December 17, 2026 [directed-bicommunity preserve](../paper_notes/directed_bicommunities_ccep_resolution_validation.md) adds a granularity gate. Inferred relative directionality agrees poorly with invasive CCEP measures at individual edges (Spearman |ρ| < .2), but better after pathway aggregation (|ρ| > .4 in the main-text summary). At K = 35, 14/35 bicommunities have significant preferred direction after Bonferroni correction. This supports a mesoscale representation, not edge-wise causal certainty or individual treatment selection. The MRI inputs are population summaries; the validation is a separate, clinically sampled epilepsy dataset.
+
+Match the unit of validation to the unit of the proposed decision. Compare pathway summaries with anatomy-, distance-, size-, and sampling-matched aggregation baselines, not only shuffled edge assignments. Then separately estimate intervention gain and test patient benefit: a relative-direction graph lacks the absolute scaling and input map required by a controller. This gate and the proposed baselines are our synthesis; no therapeutic controller is demonstrated by the connectomics paper.
+
 ## Pattern from recent papers
 
 ### Stronger pattern
