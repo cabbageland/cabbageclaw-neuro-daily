@@ -103,7 +103,7 @@ It separates four things that neuromodulation papers often blur: a measurable st
 - Pair repeated short behavioral probes with implanted sensing instead of relying on a few clinic scales.
 - Condition the biomarker on task phase and anatomy; consider a trajectory or contrast rather than a universal coherence setpoint.
 - Keep observation, intervention identification, and policy evaluation as separate validation gates.
-- Use the existing [FDTest note](fdtest_local_memory_state_sufficiency.md) to sharpen questions about unobserved history—not as an already validated episodic-memory test. Use [cortex-wide control](cortex_wide_perturbome_closed_loop_control.md) as an experimental identification/feedback benchmark, not as clinical transfer evidence.
+- Use the existing [FDTest note](../paper_notes/fdtest_local_memory_state_sufficiency.md) to sharpen questions about unobserved history—not as an already validated episodic-memory test. Use [cortex-wide control](../paper_notes/cortex_wide_perturbome_closed_loop_control.md) as an experimental identification/feedback benchmark, not as clinical transfer evidence.
 
 ### 14. Final decision
 
